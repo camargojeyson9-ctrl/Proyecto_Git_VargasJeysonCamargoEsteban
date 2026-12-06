@@ -25,3 +25,8 @@ Aplicación de consola en Python desarrollada para el Fondo de Empleados Unidos 
     * `main.py` - Creo main.py con codigo, dos funciones mostrar_menu y main, que muestra el menu en consola y pide el numero.
 
 ![Creacion de main.py y commit](Capturas/Creacion-de-main.py-commit.png)
+
+4. **Enlace repositorio local con el repositorio remoto en Github**
+    * Vincule mi repositorio local con el repositorio remoto en Github usando git remote add origin y subi la rama main con git push -u origin main con los archivos del proyecto
+
+![Enlace repositorio local con repositorio remoto](Capturas\Enlace-repositorio_local.png)
