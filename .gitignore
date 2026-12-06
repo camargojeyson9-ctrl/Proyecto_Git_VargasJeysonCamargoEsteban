@@ -3,3 +3,13 @@ __pycache__/
 
 # Datos locales
 gastos.txt
+
+# Archivos temporales y del sistema
+*.tmp
+*.temp
+*.log
+
+# Entornos virtuales
+venv/
+env/
+.venv/
