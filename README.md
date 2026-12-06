@@ -19,3 +19,9 @@ Aplicación de consola en Python desarrollada para el Fondo de Empleados Unidos 
     * `git init` — Inicializa el repositorio local de Git.
 
 ![Configuración inicial de Git](Capturas/inicio-repositorio-local.png)
+
+
+3. **Creacion de main.py**
+    * `main.py` - Creo main.py con codigo, dos funciones mostrar_menu y main, que muestra el menu en consola y pide el numero.
+
+![Creacion de main.py y commit](Capturas/Creacion-de-main.py-commit.png)
