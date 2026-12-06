@@ -1,0 +1,34 @@
+# creo las opciones de interaccion del usuario con una funcion
+
+def mostrar_menu():
+    print("=" * 42)
+    print("  MIBOLSILLO - FONDO DE EMPLEADOS UNIDOS ")
+    print("=" *42)
+    print("1. Registrar gasto")
+    print("2. Listar gastos")
+    print("3. Ver total gastado")
+    print("4. Salir")
+    print("=" * 42)
+
+def main():
+    gastos = []
+    while True:
+        mostrar_menu()
+        opcion = input("Seleccione una opcion: ").strip()
+        if opcion == "1":
+            print("Opcion 'Registrar gasto' en desarrollo\n")
+
+        elif opcion == "2":
+            print("Opcion 'Listar gastos' en desarrollo\n")
+
+        elif opcion == "3":
+            print("Opcion 'Ver total gastado' en desarrollo\n")
+
+        elif opcion == "4":
+            print("Saliendo de MiBolsillo. ¡Hasta pronto!\n")
+
+        else:
+            print("Opcion no valida. Intente de nuevo\n")
+
+if __name__ == "__main__":
+    main()
