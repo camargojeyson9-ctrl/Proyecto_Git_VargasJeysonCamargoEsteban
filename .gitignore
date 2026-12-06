@@ -1,0 +1,5 @@
+# Cache de python
+__pycache__/
+
+# Datos locales
+gastos.txt

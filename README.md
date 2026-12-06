@@ -1,0 +1,21 @@
+# Proyecto - MiBolsillo
+
+Aplicación de consola en Python desarrollada para el Fondo de Empleados Unidos con el fin de registrar gastos, listarlos y consultar el total gastado.
+
+## Integrantes y roles
+
+* **Integrador:**  Jeyson Esteban Vargas Camargo — Configuración inicial del repositorio, estructura base, rama `feature/registrar-gasto` y apoyo en documentación/correcciones.
+* **Colaborador:** [Nombre] - Clonacion del repositorio, rama `feature/listar-total` y apoyo en documentacion/correcciones.
+
+## Enlace del repositorio
+[https://github.com/camargojeyson9-ctrl/Proyecto_Git_VargasJeysonCamargoEsteban]
+
+## Paso a paso de actividades realizadas por **Integrador**
+1. **Configuracion inicial de git**
+    *  `git config --global user.name ""` / `git config --global user.email ""` - Configura la identidad del autor de los commits.
+
+2. **Iniciacion del repositorio local**
+    * `mkdir MiBolsillo` / `cd MiBolsillo` — Crea y entra al directorio del proyecto.
+    * `git init` — Inicializa el repositorio local de Git.
+
+![Configuración inicial de Git](Capturas/inicio-repositorio-local.png)
