@@ -30,3 +30,6 @@ Aplicación de consola en Python desarrollada para el Fondo de Empleados Unidos 
     * Vincule mi repositorio local con el repositorio remoto en Github usando git remote add origin y subi la rama main con git push -u origin main con los archivos del proyecto
 
 ![Enlace repositorio local con repositorio remoto](Capturas\Enlace-repositorio_local.png)
+
+5. **Creacion rama para crear registrar gasto**
+    *Cree y me cambie a la rama `features/registrar-gasto` en donde trabajare la funcionalidad de registrar gasto en main.py sin tocar directamente a main con el fin de que en main se encuentre la version estable.

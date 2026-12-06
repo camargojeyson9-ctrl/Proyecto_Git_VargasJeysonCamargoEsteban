@@ -10,13 +10,27 @@ def mostrar_menu():
     print("4. Salir")
     print("=" * 42)
 
+def registrar_gasto(gastos):
+    descripcion = input("Descripción: ").strip()
+    categoria = input("Categoría: ").strip()
+    valor = input("Valor: ").strip()
+
+    gasto = {
+        "descripcion" : descripcion,
+        "categoria" : categoria,
+        "valor" : valor,
+    }
+
+    gastos.append(gasto)
+    print(f"Gasto {descripcion} registrado correctamente\n")
+
 def main():
     gastos = []
     while True:
         mostrar_menu()
         opcion = input("Seleccione una opcion: ").strip()
         if opcion == "1":
-            print("Opcion 'Registrar gasto' en desarrollo\n")
+            registrar_gasto(gastos)
 
         elif opcion == "2":
             print("Opcion 'Listar gastos' en desarrollo\n")
@@ -26,6 +40,7 @@ def main():
 
         elif opcion == "4":
             print("Saliendo de MiBolsillo. ¡Hasta pronto!\n")
+            break
 
         else:
             print("Opcion no valida. Intente de nuevo\n")
