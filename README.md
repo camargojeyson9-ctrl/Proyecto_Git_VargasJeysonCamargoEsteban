@@ -32,10 +32,33 @@ Aplicación de consola en Python desarrollada para el Fondo de Empleados Unidos 
 ![Enlace repositorio local con repositorio remoto](Capturas/Enlace-repositorio_local.png)
 
 5. **Creacion rama para crear registrar gasto**
-    *Cree y me cambie a la rama `features/registrar-gasto` en donde trabajare la funcionalidad de registrar gasto en main.py sin tocar directamente a main con el fin de que en main se encuentre la version estable.
+    *Cree y me cambie a la rama `feature/registrar-gasto` en donde trabajare la funcionalidad de registrar gasto en main.py sin tocar directamente a main con el fin de que en main se encuentre la version estable.
 
 6. **Creacion funcion registrar gasto en main**
 Creé y me cambié a feature/registrar-gasto para desarrollar la opción de registrar gastos sin tocar directamente la rama estable main; agregué la función registrar_gasto que solicita descripción, categoría y valor, almacena el gasto en la lista gastos y registra el avance con un commit feat:
+
+7. **Modificacion Titulo para conflicto**
+
+    * `git checkout main` - Me cambio a la rama main.
+    * `git pull` - Traigo main actualizado con las ramas trabajas por mi compañero.
+    * `git checkout fix/validar-valor` - Con la rama validar-valor cambio el titulo en main.py (linea 5) y guardo.
+    * `git add` `git commit -m` - Subo el commit como style debido a que solo cambie titulo.
+    * `git checkout main` `git merge fix/validar-valor` Me posiciono en rama main y uno el commit realizado a rama main.
+    * `git push origin main` Subo cambios a repositorio remoto para que mi compañero realice Pull y proceda a generar el conflicto. 
+
+    ![Modificacion de titulo para conflicto](Capturas/Flujo-conflicto.png)
+
+
+8. **Mejora funcion registrar gasto**
+    * `git checkout main` - Me cambio a la rama main.
+    * `git pull` - Traigo main actualizado con las ramas unidas feature/listar-total.
+    * `git checkout fix/validar-valor` Trabajo en main.py y blindo la funcion registrar gasto para que si el usuario registra informacion en letras o numeros negativos no tenga error el codigo.
+    * `git add` `git commit -m` Subo el commit de los cambios realizados en main.py.
+    * `git merge fix/validar-valor` Uno mi rama a main para dejar el cambio hecho en produccion. 
+    * `git push origin main` Sincronizo los cambios para publicarlos en la rama main actualizado en Github.
+
+    ![Flujo de Pull y Push](Capturas/Pull-actualizacion-repo.png)
+    ![Flujo de Pull y Push](Capturas/Flujo.png)
 
 ## Paso a paso de actividades realizadas por **Colaborador**
 
@@ -105,6 +128,7 @@ Creé y me cambié a feature/registrar-gasto para desarrollar la opción de regi
 ![Pull y conflicto al hacer merge](Capturas/merge-conflicto-terminal.png)
 
 ![Conflicto en VS Code](Capturas/conflicto-vscode.png)
+
 
 * **Opciones que da VS Code:**
     * Current Change: la versión que ya estaba en main (`MIBOLSILLO - FINANZAS PERSONALES`, la de mi compañero).
