@@ -44,7 +44,8 @@ def listar_gastos(gastos):
     print("\n--- LISTA DE GASTOS ---")
     numero = 1
     for gasto in gastos:
-        print(f"{numero}. {gasto['descripcion']} | {gasto['categoria']} | ${gasto['valor']}")
+        valor_texto = f"{float(gasto['valor']):,.0f}".replace(",", ".")
+        print(f"{numero}. {gasto['descripcion']} | {gasto['categoria']} | ${valor_texto}")
         numero = numero + 1
     print()
 
