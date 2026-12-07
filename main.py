@@ -36,6 +36,15 @@ def listar_gastos(gastos):
         numero = numero + 1
     print()
 
+def ver_total(gastos):
+    total = 0
+    for gasto in gastos:
+        total = total + float(gasto["valor"])
+
+    total_texto = f"{total:,.0f}".replace(",", ".")
+    print(f"\nGastos registrados: {len(gastos)}")
+    print(f"Total gastado: ${total_texto}\n")
+
 def main():
     gastos = []
     while True:
@@ -48,7 +57,7 @@ def main():
             listar_gastos(gastos)
 
         elif opcion == "3":
-            print("Opcion 'Ver total gastado' en desarrollo\n")
+            ver_total(gastos)
 
         elif opcion == "4":
             print("Saliendo de MiBolsillo. ¡Hasta pronto!\n")
