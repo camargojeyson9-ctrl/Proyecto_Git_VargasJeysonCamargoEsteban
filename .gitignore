@@ -13,3 +13,6 @@ gastos.txt
 venv/
 env/
 .venv/
+
+# Informacion sensible (contraseñas, claves)
+.env
