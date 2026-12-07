@@ -13,16 +13,28 @@ def mostrar_menu():
 def registrar_gasto(gastos):
     descripcion = input("Descripción: ").strip()
     categoria = input("Categoría: ").strip()
-    valor = input("Valor: ").strip()
+
+    while True:
+        entrada_valor = input("Valor: ").strip().replace(",", ".")
+        try:
+            valor = float(entrada_valor)
+        except ValueError:
+            print("Valor no válido. Ingrese un número (no letras ni símbolos).")
+            continue
+
+        if valor <= 0:
+            print("El valor debe ser mayor que cero (no se permiten ceros ni negativos).")
+            continue
+
+        break
 
     gasto = {
-        "descripcion" : descripcion,
-        "categoria" : categoria,
-        "valor" : valor,
+        "descripcion": descripcion,
+        "categoria": categoria,
+        "valor": valor,
     }
-
     gastos.append(gasto)
-    print(f"Gasto {descripcion} registrado correctamente\n")
+    print(f'Gasto "{descripcion}" registrado correctamente.')
 
 def main():
     gastos = []
