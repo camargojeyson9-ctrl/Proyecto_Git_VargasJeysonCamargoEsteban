@@ -39,7 +39,7 @@ def listar_gastos(gastos):
 def ver_total(gastos):
     total = 0
     for gasto in gastos:
-        total = total + float(gasto["valor"])
+        total = total - float(gasto["valor"])
 
     total_texto = f"{total:,.0f}".replace(",", ".")
     print(f"\nGastos registrados: {len(gastos)}")
