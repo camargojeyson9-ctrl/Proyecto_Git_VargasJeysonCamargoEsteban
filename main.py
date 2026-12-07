@@ -24,6 +24,18 @@ def registrar_gasto(gastos):
     gastos.append(gasto)
     print(f"Gasto {descripcion} registrado correctamente\n")
 
+def listar_gastos(gastos):
+    if len(gastos) == 0:
+        print("No hay gastos registrados.\n")
+        return
+
+    print("\n--- LISTA DE GASTOS ---")
+    numero = 1
+    for gasto in gastos:
+        print(f"{numero}. {gasto['descripcion']} | {gasto['categoria']} | ${gasto['valor']}")
+        numero = numero + 1
+    print()
+
 def main():
     gastos = []
     while True:
@@ -33,7 +45,7 @@ def main():
             registrar_gasto(gastos)
 
         elif opcion == "2":
-            print("Opcion 'Listar gastos' en desarrollo\n")
+            listar_gastos(gastos)
 
         elif opcion == "3":
             print("Opcion 'Ver total gastado' en desarrollo\n")
