@@ -2,7 +2,7 @@
 
 def mostrar_menu():
     print("=" * 42)
-    print("  MIBOLSILLO - FINANZAS PERSONALES ")
+    print("  MIBOLSILLO - CONTROL DE GASTOS ")
     print("=" *42)
     print("1. Registrar gasto")
     print("2. Listar gastos")
@@ -24,6 +24,27 @@ def registrar_gasto(gastos):
     gastos.append(gasto)
     print(f"Gasto {descripcion} registrado correctamente\n")
 
+def listar_gastos(gastos):
+    if len(gastos) == 0:
+        print("No hay gastos registrados.\n")
+        return
+
+    print("\n--- LISTA DE GASTOS ---")
+    numero = 1
+    for gasto in gastos:
+        print(f"{numero}. {gasto['descripcion']} | {gasto['categoria']} | ${gasto['valor']}")
+        numero = numero + 1
+    print()
+
+def ver_total(gastos):
+    total = 0
+    for gasto in gastos:
+        total = total + float(gasto["valor"])
+
+    total_texto = f"{total:,.0f}".replace(",", ".")
+    print(f"\nGastos registrados: {len(gastos)}")
+    print(f"Total gastado: ${total_texto}\n")
+
 def main():
     gastos = []
     while True:
@@ -33,10 +54,10 @@ def main():
             registrar_gasto(gastos)
 
         elif opcion == "2":
-            print("Opcion 'Listar gastos' en desarrollo\n")
+            listar_gastos(gastos)
 
         elif opcion == "3":
-            print("Opcion 'Ver total gastado' en desarrollo\n")
+            ver_total(gastos)
 
         elif opcion == "4":
             print("Saliendo de MiBolsillo. ¡Hasta pronto!\n")
