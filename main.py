@@ -2,7 +2,7 @@
 
 def mostrar_menu():
     print("=" * 42)
-    print("  MIBOLSILLO - FONDO DE EMPLEADOS UNIDOS ")
+    print("  MIBOLSILLO - FINANZAS PERSONALES ")
     print("=" *42)
     print("1. Registrar gasto")
     print("2. Listar gastos")
